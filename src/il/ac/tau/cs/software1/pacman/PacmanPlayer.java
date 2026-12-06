@@ -1,16 +1,16 @@
 package il.ac.tau.cs.software1.pacman;
 
+import il.ac.tau.cs.software1.components.ImageComponent;
 import il.ac.tau.cs.software1.core.*;
 import il.ac.tau.cs.software1.inventory.Collectible;
 import il.ac.tau.cs.software1.inventory.InventoryComponent;
-import il.ac.tau.cs.software1.components.ImageComponent;
 import il.ac.tau.cs.software1.math.Vector2;
 
 public class PacmanPlayer extends PacmanGameObject {
 		
 	protected int score = 0;
 	
-	// TODO (Question 9): add a private field of type InventoryComponent, and initialize it
+	private InventoryComponent inventoryComponent = new InventoryComponent();
 	
 	public PacmanPlayer(PacmanGridComponent initialPosition) {
 		super(initialPosition);
@@ -55,8 +55,7 @@ public class PacmanPlayer extends PacmanGameObject {
 	}
 	
 	public InventoryComponent getInventoryComponent() {
-		// TODO (Question 9): return the InventoryComponent field
-		return null;
+		return inventoryComponent;
 	}
 	
 	public void addScore(int bonus) {
